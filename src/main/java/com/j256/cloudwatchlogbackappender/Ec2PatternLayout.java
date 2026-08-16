@@ -11,23 +11,23 @@ import ch.qos.logback.classic.PatternLayout;
 public class Ec2PatternLayout extends PatternLayout {
 
 	{
-		DEFAULT_CONVERTER_MAP.put("instance", InstanceNameConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("instanceName", InstanceNameConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("in", InstanceNameConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("instanceId", InstanceIdConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("iid", InstanceIdConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("taskId", TaskIdConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("uuid", UuidConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("hostName", HostNameConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("host", HostNameConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("hostAddress", HostAddressConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("address", HostAddressConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("addr", HostAddressConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("systemProperty", SystemPropertyConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("property", SystemPropertyConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("prop", SystemPropertyConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("systemEnviron", SystemEnvironConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("environ", SystemEnvironConverter.class.getName());
-		DEFAULT_CONVERTER_MAP.put("env", SystemEnvironConverter.class.getName());
+		getInstanceConverterMap().put("instance", InstanceNameConverter::new);
+		getInstanceConverterMap().put("instanceName", InstanceNameConverter::new);
+		getInstanceConverterMap().put("in", InstanceNameConverter::new);
+		getInstanceConverterMap().put("instanceId", InstanceIdConverter::new);
+		getInstanceConverterMap().put("iid", InstanceIdConverter::new);
+		getInstanceConverterMap().put("taskId", TaskIdConverter::new);
+		getInstanceConverterMap().put("uuid", UuidConverter::new);
+		getInstanceConverterMap().put("hostName", HostNameConverter::new);
+		getInstanceConverterMap().put("host", HostNameConverter::new);
+		getInstanceConverterMap().put("hostAddress", HostAddressConverter::new);
+		getInstanceConverterMap().put("address", HostAddressConverter::new);
+		getInstanceConverterMap().put("addr", HostAddressConverter::new);
+		getInstanceConverterMap().put("systemProperty", SystemPropertyConverter::new);
+		getInstanceConverterMap().put("property", SystemPropertyConverter::new);
+		getInstanceConverterMap().put("prop", SystemPropertyConverter::new);
+		getInstanceConverterMap().put("systemEnviron", SystemEnvironConverter::new);
+		getInstanceConverterMap().put("environ", SystemEnvironConverter::new);
+		getInstanceConverterMap().put("env", SystemEnvironConverter::new);
 	}
 }
